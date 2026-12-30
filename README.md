@@ -1,16 +1,33 @@
-## Hi there 👋
+# Merhaba, ben Yusuf 👋
 
-<!--
-**mqmika/mqmika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Oyun ve yazılım geliştiriyorum, hazır sistemler ve modeller üretiyorum. **MAMİSONT** adlı bir marka kurmaya çalışıyorum.
 
-Here are some ideas to get you started:
+## 🚀 Şu an neler yapıyorum?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎮 **Roblox** tarafında oyun geliştiriyorum.
+- 🧩 Oyunlar ve projeler için **model ve hazır sistemler** üretiyorum.
+- 📱 **4 sosyal medya hesabı** yönetiyorum.
+- 🤝 Kâr amacı gütmeyen projeler yapıyorum.
+- 📦 Ücretli sistemler, modeller ve **prompt eğitim kitleri** hazırlıyorum.
+- 🔧 GitHub hesabımda düzenli olarak bol bol hazır sistem paylaşacağım.
+
+## 🛠️ Geçmiş deneyimlerim
+
+### Minecraft Server Developer (3 yıl, 2025'e kadar)
+30'dan fazla sunucuya yazılım desteği sağladım.
+
+### Unity Oyun Geliştirme (2 yıl)
+Korku ve RPG oyunları üzerine geliştirme yaptım.
+
+### Sosyal Medya
+Toplamda 15'i aşkın sosyal medya hesabıyla ilgilendim.
+
+## 🛒 MAMİSONT Mağaza (Yakında)
+
+Ücretli sistemlerimi, modellerimi ve prompt eğitim kitlerimi satın almak isterseniz takipte kalın. **Mağaza sayfası yakında burada olacak.**
+
+## 📬 İletişim
+
+İş teklifleri, sorular ve iş birlikleri için Discord üzerinden bana ulaşabilirsiniz:
+
+**Discord:** `mqmika_`
